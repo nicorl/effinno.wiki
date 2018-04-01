@@ -1,5 +1,10 @@
 Una pantalla LCD son dispositivos diseñados para mostrar información en forma gráfica. LCD significa Liquid Crystal Display (Display de cristal líquido). La mayoría de las pantallas LCD vienen unidas a una placa de circuito y poseen pines de entrada/salida de datos. Como se podrán imaginar, Arduino es capaz de utilizar las pantallas LCD para desplegar datos.
 
+![Pines LCD1](https://github.com/nicorl/effinno/blob/master/imagenes/Wiki/LCD/pines-lcd.png)
+
+![Pines LCD2](https://github.com/nicorl/effinno/blob/master/imagenes/Wiki/LCD/pines-lcd-2.png)
+
+
 Estas pantallas constan de 16 pines. De izquierda a derecha, sus usos son los siguientes:
 
 Pin 1 – VSS o GND
