@@ -33,6 +33,20 @@ tipodedato Funcion(parametro) {
 
 ## Control de flujo 
 1. If - else
+```javascript
+if (condition1)
+{
+  // do Thing A
+}
+else if (condition2)
+{
+  // do Thing B
+}
+else
+{
+  // do Thing C
+}
+```
 2. For
 3. While
 4. Do ... While
